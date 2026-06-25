@@ -1,0 +1,113 @@
+*{
+    margin: 0%;
+    padding: 3%;
+}
+
+body{
+background-image: url(img/BOOKPORTADA.png);
+background-repeat: no-repeat;
+background-size: 76%;
+background-position: center;
+background-color: black;
+overflow-y: scroll;
+overflow-x: scroll;
+}
+form , input {
+    border-radius: 10%;
+    background-color: rgba(216, 32, 32, 0.342);
+    margin: 5%;
+    height: auto;
+    padding: 1%;
+}
+ input ,button :hover{
+    background:#aaa;
+    animation-name: myanimacion;
+    animation-duration: 8s;
+    animation-delay:1s;
+    animation-iteration-count: infinite;
+  }
+  /*menu*/
+  #header, ul, nav, li, a {
+    margin: 0%;
+    padding: 0%;
+    text-align: center;
+  }
+  #fondo {
+    z-index: -1;
+    position: absolute;
+    height: 720px;
+  }
+  image{
+    
+    
+    
+  }
+/*animacion boton welcome*/
+@keyframes myanimacion {
+    0%{background: #aaa}
+    15%{background:green;}
+    20%{background:purple;}
+    25%{background:white};
+    30%{background:green;}
+    35%{background:yellow;}
+    40%{background:red;}
+    45%{background:silver}
+    50%{background:green;}
+    55%{background:orange;}
+    60%{background:goldenrod;}
+    65%{background:green;}
+    70%{background:pink;}
+    75%{background:aqua;}
+    80%{background:black;}
+    85%{background:green;}
+    90%{background:brown;}
+    95%{background:blue;}
+    100%{bacground:green;}
+  }
+  /*portabilidad o responsive resolution
+  @media only screen and (max-width 467px) {
+    body img  background{
+       size:50px;
+    }
+    
+    @media only screen and (max-width 767px) {
+    
+     .menu-icon {
+       display: block;
+       cursor: pointer;
+     }
+    
+      .navigation {
+        width: 100%;
+        margin-top: 1rem;
+      }
+    
+      .navigation ul {
+        display: none
+      }
+    
+    .menu-icon ul.show {
+      display: block;
+    }
+    
+    
+    
+      .navigation ul li {
+        display: block;
+      }
+    
+      .navigation ul li a {
+        display: block;
+        padding: 0.5rem 1rem;
+        transition: all 0.4s linear;
+        border-radius: 5px;
+      }
+    
+      .navigation ul li a:hover {
+        background:  #efb810;
+      }
+    
+    @media only screen and (max-width 360px) {
+    }
+    
+  

@@ -1,0 +1,61 @@
+*{
+    margin: 1%;
+    padding:3%;
+}
+#hoja{
+    font-family: cursive;
+    font-size: 1.3em;
+    text-align: right;
+}
+body {
+    background-image: url(PortavsD2.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 76%;
+    background-attachment: fixed;
+}
+h1, p, i{
+    text-align: right 5%;
+}
+#header {
+    display:inline-flex;
+    color:green;
+    padding: 2rem 0;
+    position:fixed;
+    left: 0;
+    top: 0;
+    right: 0;
+  }
+
+
+  
+ #assets{
+    margin: 0%;
+    animation-name: myanimacion;
+    animation-duration: 23s;
+    animation-delay:1s;
+    animation-iteration-count: infinite;
+  }
+/*animacion*/
+@keyframes myanimacion {
+    0%{background: rgb(22, 22, 22)}
+    15%{background:rgb(48, 49, 48);}
+    20%{background:rgb(73, 71, 73);}
+    25%{background:rgb(84, 83, 83)};
+    30%{background:rgb(87, 88, 87);}
+    35%{background:rgb(116, 116, 115);}
+    40%{background:rgb(144, 142, 142);}
+    45%{background:silver}
+    50%{background:rgb(192, 196, 192);}
+    55%{background:rgb(255, 253, 250);}
+    60%{background:rgb(242, 239, 232);}
+    65%{background:rgb(216, 240, 216);}
+    70%{background:rgb(238, 215, 219);}
+    75%{background:rgb(240, 196, 196);}
+    80%{background:rgb(242, 164, 164);}
+    85%{background:rgb(239, 154, 154);}
+    90%{background:rgb(219, 117, 117);}
+    95%{background:rgb(243, 110, 110);}
+    100%{bacground:rgb(251, 3, 3);}
+  }
+  

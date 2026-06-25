@@ -1,0 +1,45 @@
+*{
+    margin:0;
+    padding:0;
+}
+
+
+
+body{
+    margin:10px;
+    background-color: rgb(18, 110, 231);
+    text-align: center;
+    font-family: cursive;
+    font-size: 1.3em;
+    color: antiquewhite;
+    text-shadow:1px 3px 1px #0a0a0a;
+    animation-name: myanimacion;
+    animation-duration: 8s;
+    animation-delay:3.2s;
+    animation-iteration-count: infinite;
+
+     
+}
+
+/*animacion boton welcome*/
+@keyframes myanimacion {
+    0%{background: #aaa}
+    15%{background:green;}
+    20%{background:purple;}
+    25%{background:white};
+    30%{background:green;}
+    35%{background:yellow;}
+    40%{background:red;}
+    45%{background:silver}
+    50%{background:green;}
+    55%{background:orange;}
+    60%{background:goldenrod;}
+    65%{background:green;}
+    70%{background:pink;}
+    75%{background:aqua;}
+    80%{background:black;}
+    85%{background:green;}
+    90%{background:brown;}
+    95%{background:blue;}
+    100%{bacground:green;}
+  }

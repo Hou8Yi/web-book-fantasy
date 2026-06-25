@@ -1,0 +1,242 @@
+*{
+  margin:0;
+  padding:0;
+}
+
+
+body {
+font-family: georgia, times, sans-serif;
+color:#000;
+font-size: 1.3rem;
+line-height: 1.4em;
+margin: 0;
+background-image: url(img/PortavsD2.png);
+background-size: 100%;
+background-position: center center;
+background-attachment: fixed;
+width: 85%;
+max-width: 850px;
+margin: 0 auto;
+}
+
+.img{
+  width: 35%;
+  max-width: 350px;
+  margin: 0 auto;
+
+}
+#hoja{
+  font-family: cursive;
+  font-size: 1.3em;
+  text-align: right;
+}
+
+
+
+
+
+#caja{
+  background: gray;
+  text-align: center;
+  padding: 20px;
+  width: 500px;
+  height: 200px;
+  margin: 0 auto;
+}
+
+#resultado{
+  color: red;
+  font-size: 24px;
+}
+
+.mainmenubtn {
+  background-color: skyblue;
+  color: white;
+  border: none;
+  cursor: pointer;
+  padding:20px;
+  margin-top:20px;
+}
+.mainmenubtn:hover {
+  background-color: blue;
+  }
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+.dropdown-child {
+  display: none;
+  background-color: skyblue;
+  min-width: 200px;
+}
+.dropdown-child a {
+  color: blue;
+  padding: 20px;
+  text-decoration: none;
+  display: block;
+}
+.dropdown:hover .dropdown-child {
+  display: block;
+}
+
+
+/* contenido texto alineado */
+
+
+
+
+h1 {
+  font-size:2rem;
+  line-height: 1.3em;
+  width: 85%;
+  max-width: 850px;
+  margin: 0 auto;
+}
+p {
+  margin-bottom: 1.6em;
+}
+
+.container {
+  width: 85%;
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.header {
+  background: rgba(51, 51, 51, 0.444);
+  color:green;
+  padding: 2rem 0;
+  position: fixed;
+  left: 0;
+  top: 0;
+  right: 0;
+}
+/* texto de cabecera */
+.header a {
+  color: rgb(184, 11, 11);
+  text-decoration: none;
+}
+
+.logo-nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap;
+}
+
+.logo {
+  letter-spacing: 20px;
+  font-size: 1.3em;
+}
+header a img {
+  size:15px;
+}
+
+.menu-icon {
+  display:block;
+}
+
+.navigation ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  height: 45px;
+}
+
+.navigation ul li {
+  display:inline-flex;
+  margin-left: 100px;
+}
+
+.navigation ul li a {
+  display: block;
+  padding: 0.5rem 0rem;
+  transition: all 0.4s linear;
+  border-radius: 5px;
+}
+
+.navigation ul li a:hover {
+  background:  #efb810;
+}
+
+.main {
+  padding-top: 12rem;
+}
+.arrow{
+  background:#84465;
+  color:#8984468;
+  font-family: sans-serif;
+}
+.article{
+  margin:10,auto;
+  padding-right: 15em;
+
+
+}
+.container{
+  margin-left: auto;
+  padding-left: 3px;
+}
+
+.footer {
+  background: #f2f2f2;
+  padding: 4rem 0;
+  text-align: center;
+  margin-top: 6rem;
+  color: #844979;
+
+}
+.header a img{
+  padding: 10px /* gives equal padding all round */
+
+/* padding: 10px 20px /* gives 10 at top and bottom and 20 on the sides */ */
+
+/* padding: 10px 20px 30px 30px /* 10 top, 20 right, 30 bottom and left */ */
+
+/* padding-top: 10px */
+} 
+/*  /*portabilidad o responsive resolution*/
+  @media only screen and (max-width 467px) {
+    body img  background{
+       size:50px;
+    }
+    
+    @media only screen and (max-width 767px) {
+    
+     .menu-icon {
+       display: block;
+       cursor: pointer;
+     }
+    
+      .navigation {
+        width: 100%;
+        margin-top: 1rem;
+      }
+    
+      .navigation ul {
+        display: none
+      }
+    
+    .menu-icon ul.show {
+      display: block;
+    }
+    
+    
+    
+      .navigation ul li {
+        display: block;
+      }
+    
+      .navigation ul li a {
+        display: block;
+        padding: 0.5rem 1rem;
+        transition: all 0.4s linear;
+        border-radius: 5px;
+      }
+    
+      .navigation ul li a:hover {
+        background:  #efb810;
+      }
+    
+    @media only screen and (max-width 360px) {
+    }
